@@ -1,0 +1,11 @@
+{
+  "autoload": {
+    "psr-4": {
+      "GroundedSoftware": "app/"
+    }
+  },
+  "require": {
+    "php": ">=8.0"
+  },
+  "rev": "73pj-2f45"
+}
